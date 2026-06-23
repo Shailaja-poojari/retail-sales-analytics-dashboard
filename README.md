@@ -1,39 +1,116 @@
-# Data-Analytics-Projects
-Data Analytics Projects
+# Data Professional Survey Analysis Dashboard
 
-A collection of data analytics projects showcasing data cleaning, transformation, exploration, and visualization using SQL, Python, Excel, and Power BI.
+## Project Overview
 
-About This Repository
-This repository contains various data analytics projects where I apply data cleaning, analysis, and visualization techniques to extract insights from raw datasets. Each project includes:
+This project analyzes survey responses from data professionals across different countries and job roles. The objective was to understand salary trends, programming language preferences, work-life balance satisfaction, and career challenges faced by professionals working in the data domain.
 
-Data Cleaning & Transformation – Using SQL, Python, and Excel to preprocess and structure data.
- Exploratory Data Analysis (EDA) – Identifying trends, patterns, and missing values.
- Visualizations & Dashboards – Creating meaningful reports for data-driven decision-making.
- Tools Used – SQL, Python (Pandas, Matplotlib, Seaborn), Excel, Power BI, and more.
+The project demonstrates the complete data analytics workflow, including data cleaning, exploratory data analysis (EDA), and interactive dashboard development using Power BI.
 
-📂 Projects Included
-World Population Analysis
-Analyzed global population trends using Python and Pandas.
-Cleaned and processed raw data, handled missing values, and performed statistical analysis.
-Created visualizations (heatmaps, box plots) using Matplotlib and Seaborn to identify key insights.
+---
 
-Customer Data Cleaning
-Processed a customer call list dataset using Pandas, standardizing names, phone numbers, and addresses.
-Removed duplicates, handled missing values, and split unstructured address data into structured fields.
-Filtered "Do Not Contact" customers and optimized the dataset for further analysis.
+## Business Problem
 
-SQL Data Cleaning & Exploration
-Utilized SQL queries to clean and transform raw data for better usability.
-Removed duplicates, corrected inconsistencies, and structured datasets for reporting.
-Applied aggregation and filtering functions to identify trends and missing data patterns, ensuring data integrity.
+Organizations and aspiring data professionals often seek insights into:
 
-📊 Excel Data Analysis
-Conducted business data analysis using Excel, implementing pivot tables, VLOOKUP, and advanced formulas.
-Filtered and aggregated large datasets to extract key insights and improve decision-making.
-Created interactive reports and dashboards to visualize trends effectively.
+* Salary trends across data-related roles
+* Popular programming languages used in the industry
+* Work-life balance satisfaction
+* Career entry challenges in the data field
+* Geographic distribution of data professionals
 
-📈 Power BI Data Analysis & Dashboard
-Cleaned and transformed raw data in Power BI using Power Query, ensuring accuracy and consistency.
-Conducted exploratory data analysis to identify key trends and insights.
-Designed an interactive dashboard with KPIs, charts, and drill-down reports for data-driven decision-making.
-Utilized DAX (Data Analysis Expressions) to create calculated columns and measures for advanced reporting.
+This dashboard provides a consolidated view of these insights.
+
+---
+
+## Tools & Technologies
+
+* SQL
+* Python (Pandas)
+* Excel
+* Power BI
+* Power Query
+* DAX
+
+---
+
+## Project Workflow
+
+1. Data Collection
+
+   * Imported survey response data from the source dataset.
+
+2. Data Cleaning
+
+   * Removed duplicate records.
+   * Handled missing and inconsistent values.
+   * Standardized categorical fields.
+
+3. Exploratory Data Analysis (EDA)
+
+   * Analyzed salary distributions.
+   * Evaluated programming language preferences.
+   * Identified satisfaction trends across job roles.
+
+4. Dashboard Development
+
+   * Built interactive visualizations in Power BI.
+   * Created KPI cards and drill-down reports.
+   * Implemented DAX measures for reporting.
+
+---
+
+## Dashboard Insights
+
+### Average Salary by Job Title
+
+Analyzed salary differences across various data-related roles including Data Analyst, Data Scientist, Data Engineer, and Data Architect.
+
+### Country-wise Survey Distribution
+
+Visualized participation across countries to understand geographic representation.
+
+### Programming Language Preferences
+
+Compared language adoption among different job roles.
+
+### Work-Life Balance Satisfaction
+
+Measured overall employee satisfaction regarding work-life balance.
+
+### Salary Satisfaction
+
+Evaluated how satisfied professionals are with their current compensation.
+
+### Difficulty Breaking Into Data
+
+Analyzed survey responses regarding challenges faced while entering the data industry.
+
+---
+
+## Key Skills Demonstrated
+
+* Data Cleaning
+* Data Transformation
+* SQL Querying
+* Exploratory Data Analysis
+* Dashboard Design
+* Data Visualization
+* Business Intelligence Reporting
+* DAX Calculations
+* Insight Generation
+
+---
+
+## Future Enhancements
+
+* Predictive salary analysis using machine learning.
+* Interactive filtering by experience level.
+* Industry-wise benchmarking dashboards.
+* Automated data refresh pipeline.
+
+---
+
+## Author
+
+Shailaja Poojari
+Aspiring Data Analyst | SQL | Python | Power BI | Excel
